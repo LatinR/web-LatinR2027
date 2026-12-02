@@ -1,0 +1,84 @@
+---
+title: "{{< meta titulo-programa-detallado >}}"
+knitr:
+  opts_chunk:
+    echo: false
+    message: false
+    warning: false
+---
+
+```{r}
+source(here::here("R/generar-programa.R"))
+idioma <- Sys.getenv("QUARTO_PROFILE", "es")
+```
+
+::: {.content-visible when-profile="es"}
+Este es el programa detallado de LatinR 2026. Puedes ver una vista general en el [programa resumido](index.qmd).
+
+::: {.callout-note .programa-nota icon=false}
+Este programa puede sufrir modificaciones.
+:::
+:::
+
+::: {.content-visible when-profile="pt"}
+Esta é a programação detalhada do LatinR 2026. Você pode ver uma visão geral no [programa resumido](index.qmd).
+
+::: {.callout-note .programa-nota icon=false}
+Este programa pode sofrer alterações.
+:::
+:::
+
+::: {.content-visible when-profile="en"}
+This is the detailed program of LatinR 2026. You can see an overview in the [summarised program](index.qmd).
+
+::: {.callout-note .programa-nota icon=false}
+This program may change.
+:::
+:::
+
+::: {.panel-tabset .programa-dias}
+
+```{r}
+#| results: asis
+imprimir_programa(idioma)
+```
+
+:::
+
+```{=html}
+<script>
+// Abre la pestaña del día que corresponde:
+// - Si el enlace apunta a una sesión (#sesion-S1, etc., desde el programa resumido),
+//   abre la pestaña de esa sesión y baja hasta ella.
+// - Si no, durante la conferencia abre la pestaña del día actual (hora de Colombia).
+//   Antes y después de la conferencia queda la primera pestaña.
+function mostrarPestana(elemento) {
+  const pestana = elemento && elemento.closest(".tab-pane");
+  if (!pestana) return false;
+  const boton = document.querySelector('[data-bs-target="#' + pestana.id + '"]');
+  if (boton) bootstrap.Tab.getOrCreateInstance(boton).show();
+  return true;
+}
+
+function abrirPestanaDelDia() {
+  if (location.hash) {
+    const sesion = document.getElementById(decodeURIComponent(location.hash.slice(1)));
+    if (mostrarPestana(sesion)) {
+      // Baja hasta la sala de la sesión, para que se vea su nombre. Si la sesión no es
+      // la primera de su sala, baja directo a ella. En las filas sin sala (por ejemplo,
+      // los pósters) baja hasta el comienzo de la fila, para que se vea el horario.
+      const sala = sesion.closest(".sala");
+      const primeraDeLaSala = sala && sala.querySelector(".sesion") === sesion;
+      const destino = sala ? (primeraDeLaSala ? sala : sesion) : (sesion.closest(".cronograma-row") || sesion);
+      setTimeout(() => destino.scrollIntoView(), 0);
+      return;
+    }
+  }
+  const hoy = new Intl.DateTimeFormat("en-CA", { timeZone: "America/Bogota" }).format(new Date());
+  mostrarPestana(document.querySelector('.cronograma-container[data-fecha="' + hoy + '"]'));
+}
+
+window.addEventListener("load", abrirPestanaDelDia);
+window.addEventListener("hashchange", abrirPestanaDelDia);
+</script>
+```

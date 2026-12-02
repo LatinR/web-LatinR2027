@@ -1,0 +1,42 @@
+---
+title: "{{< meta titulo-programa-resumido >}}"
+knitr:
+  opts_chunk:
+    echo: false
+    message: false
+    warning: false
+---
+
+```{r}
+source(here::here("R/generar-programa.R"))
+idioma <- Sys.getenv("QUARTO_PROFILE", "es")
+```
+
+::: {.content-visible when-profile="es"}
+Las presentaciones de cada sesión están en el [programa detallado](detallado.qmd).
+
+::: {.callout-note .programa-nota icon=false}
+Este programa puede sufrir modificaciones.
+:::
+:::
+
+::: {.content-visible when-profile="pt"}
+As apresentações de cada sessão estão na [programação detalhada](detallado.qmd).
+
+::: {.callout-note .programa-nota icon=false}
+Este programa pode sofrer alterações.
+:::
+:::
+
+::: {.content-visible when-profile="en"}
+The talks in each session are listed in the [detailed program](detallado.qmd).
+
+::: {.callout-note .programa-nota icon=false}
+This program may change.
+:::
+:::
+
+```{r}
+#| results: asis
+imprimir_programa(idioma, detallado = FALSE, pestanas = FALSE)
+```

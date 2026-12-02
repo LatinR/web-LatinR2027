@@ -1,0 +1,87 @@
+lang: en
+
+# Títulos de las páginas del programa (se usan con {{< meta >}} en cronograma/programa/)
+titulo-programa-resumido: "Summarised program"
+titulo-programa-detallado: "Detailed program"
+
+format:
+  html:
+    include-in-header:
+      text: |
+        <style>.blog-section-es, .blog-section-pt { display: none !important; }</style>
+
+project:
+  output-dir: docs/en
+
+website:
+  navbar:
+    left:
+      - href: ../pt/index.html
+        text: "PT"
+      - href: ./index.html
+        text: "**EN**"  
+      - href: ../index.html
+        text: "ES"    
+      - text: "Home"
+        href: /index.html
+      # - text: Attend
+      #   menu:
+      #     - text: "Call for Papers"
+      #       href: blog/en/2026-06-03-second-deadline-extension.html
+          # - text: "About Registration"
+          #  href: blog/en/2024-08-01-register.html
+          #- text: "Registration"
+          #  href: https://www.eventbrite.com.ar/e/1939670499679
+      - text: "Conference materials"
+        href: https://github.com/LatinR/presentaciones_latinR2026
+      - text: LatinR 2026
+        menu: 
+          - text: "Location"
+            href: cronograma/lugar/location.qmd            
+          - text: "Tourist resources"
+            href: cronograma/recursos-turisticos/index-en.qmd
+          - text: "Partner Hotels"
+            href: cronograma/hoteles-aliados/index-en.qmd
+          - text: "Organizing Team"
+            href: sobre/equipo/index.qmd        
+          - href: sobre/apoyo/sponsors.qmd
+          - href: sobre/coc/code-of-conduct.qmd
+        #  - href: sobre/ediciones-anteriores/previous-editions.qmd  
+      - text: Program
+        menu:
+          - text: "Summarised program"
+            href: cronograma/programa/index.qmd 
+          - text: "Detailed program"
+            href: cronograma/programa/detallado.qmd
+      #     - text: "Program with Talks and Keynotes"
+      #       href: cronograma/programa/index.qmd
+          - text: "Keynote Speakers"
+            href: cronograma/conferencistas/keynotes.qmd
+          - text: "Workshops"
+            href: cronograma/tutoriales/workshops.qmd
+          - text: "HackeaR"
+            href: cronograma/hackear/hackear-en.qmd
+         # - text: "R Dev Day"
+         #   href: cronograma/r-dev-day/rdevday-en.qmd
+         # - text: "Traslaton rOpenSci"
+         #   href: cronograma/translaton/translaton-en.qmd            
+      - text: "News"
+        href: blog/en/index.html                 
+      - text: "Past events"
+        menu:
+        - text: "2025"
+          href: https://2025.latinr.org/
+        - text: "2024"
+          href: https://2024.latinr.org/
+        - text: "2023"
+          href: https://2023.latinr.org/
+        - text: "2022"
+          href: https://2022.latinr.org/
+        - text: "2021"
+          href: https://2021.latinr.org/
+        - text: "2020"
+          href: https://2020.latinr.org/
+        - text: "2019"
+          href: https://2019.latinr.org/
+        - text: "2018"
+          href: https://2018.latinr.org/
