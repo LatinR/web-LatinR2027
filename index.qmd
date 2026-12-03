@@ -23,6 +23,37 @@ listing:
     page-size: 3        
 ---
 
+<!--
+```{css echo=FALSE}
+.card-header-keynote{
+  background-color: #FDC08666;
+  font-weight: bold;
+}
+
+.cards-display{
+  display: grid;
+  padding-left: 10%;
+  padding-right: 10%;
+}
+
+.html-fill-container > .html-fill-item {
+  flex: inherit;
+}
+
+.img-fluid.card-img {
+  object-fit: cover;      
+  width: 80%;    
+  max-width: 80%; 
+  height: 500px;
+  max-height: 500px;    
+  border-radius: 8px;     
+  display: block; 
+  margin: 0 auto;  
+  margin-top: 1rem; 
+}
+```
+-->
+
 ::: {.content-visible when-profile="es"}
 ::: grid
 ::: {#banner .g-col-12}
@@ -59,6 +90,21 @@ Más detalles próximamente.
 ### Organiza
 
 Facultad de Matemáticas, Pontificia Universidad Católica de Chile
+
+<!--
+## Conferencistas
+
+```{r}
+#| results: asis
+#| echo: false
+#| eval: true
+source(here::here("R/generar-info-keynotes.R"))
+info_keynotes <- generar_info_keynotes()
+
+generar_cards_keynotes(info_keynotes, col_information = "info_es", width_col = "20%")
+
+```
+-->
 :::
 
 
@@ -99,6 +145,21 @@ More details coming soon.
 ### Hosted by
 
 Facultad de Matemáticas, Pontificia Universidad Católica de Chile
+
+<!--
+## Keynotes
+
+```{r}
+#| results: asis
+#| echo: false
+#| eval: true
+source(here::here("R/generar-info-keynotes.R"))
+info_keynotes <- generar_info_keynotes()
+
+generar_cards_keynotes(info_keynotes, col_information = "info_en", width_col = "20%")
+
+```
+-->
 :::
 
 ::: {.content-visible when-profile="pt"}
@@ -138,6 +199,21 @@ Mais detalhes em breve.
 ### Organização
 
 Facultad de Matemáticas, Pontificia Universidad Católica de Chile
+
+<!--
+## Palestrantes principais
+
+```{r}
+#| results: asis
+#| echo: false
+#| eval: true
+source(here::here("R/generar-info-keynotes.R"))
+info_keynotes <- generar_info_keynotes()
+
+generar_cards_keynotes(info_keynotes, col_information = "info_pt", width_col = "20%")
+
+```
+-->
 :::
 
 
