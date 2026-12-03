@@ -4,7 +4,7 @@ project:
     port: 4200  
 
 website:
-  title: "LatinR 2026"
+  title: "LatinR 2027"
   sidebar: false
   navbar:
     pinned: false
@@ -16,7 +16,7 @@ website:
     search: true
   page-footer: 
 #    left: "Proudly supported by R Consortium"
-    center: "CC BY-NC © 2018-2026, LatinR Team" 
+    center: "CC BY-NC © 2018-2027, LatinR Team" 
     right: 
       - icon: envelope
         aria-label: "Email"
