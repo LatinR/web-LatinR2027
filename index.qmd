@@ -2,25 +2,27 @@
 pagetitle: "LatinR 2027"
 toc: false
 page-layout: custom
-listing:
-  - id: blog-es
-    contents: blog/es/2*.md
-    fields: [date, title, categories]
-    sort: "date desc"
-    type: grid
-    page-size: 3
-  - id: blog-en
-    contents: blog/en/2*.md
-    fields: [date, title, categories]
-    sort: "date desc"
-    type: grid
-    page-size: 3
-  - id: blog-pt
-    contents: blog/pt/2*.md
-    fields: [date, title, categories]
-    sort: "date desc"
-    type: grid
-    page-size: 3        
+# Listado de novedades (blog) de LatinR 2026, deshabilitado junto con la
+# sección "Novedades/News/Novidades" del cuerpo de la página.
+# listing:
+#   - id: blog-es
+#     contents: blog/es/2*.md
+#     fields: [date, title, categories]
+#     sort: "date desc"
+#     type: grid
+#     page-size: 3
+#   - id: blog-en
+#     contents: blog/en/2*.md
+#     fields: [date, title, categories]
+#     sort: "date desc"
+#     type: grid
+#     page-size: 3
+#   - id: blog-pt
+#     contents: blog/pt/2*.md
+#     fields: [date, title, categories]
+#     sort: "date desc"
+#     type: grid
+#     page-size: 3        
 ---
 
 <!--
@@ -70,6 +72,7 @@ listing:
 :::
 :::
 
+::: {.content-wrap}
 useR! es la conferencia anual de la comunidad R. Desde 2004, reúne a quienes usan y desarrollan R —desde científicos de datos e investigadores hasta docentes, estudiantes y desarrolladores de paquetes—, en la industria y en la academia, para charlas, tutoriales y actividades de networking. Es un evento sin fines de lucro, gestionado por voluntarios y apoyado por la R Foundation.
 
 En 2027, useR! llega por primera vez a Sudamérica, a Santiago de Chile. La conferencia será también la décima edición de LatinR, la conferencia latinoamericana sobre el uso de R. ¡Un hito para celebrar juntos!
@@ -90,6 +93,7 @@ Más detalles próximamente.
 ### Organiza
 
 Facultad de Matemáticas, Pontificia Universidad Católica de Chile
+:::
 
 <!--
 ## Conferencistas
@@ -125,6 +129,7 @@ generar_cards_keynotes(info_keynotes, col_information = "info_es", width_col = "
 :::
 :::
 
+::: {.content-wrap}
 useR! is the annual conference of the R community. Since 2004, it has brought together people who use and develop R, from data scientists and researchers to educators, students and package developers, in industry and academia, for talks, tutorials and networking. It is a nonprofit, volunteer-run event supported by the R Foundation.
 
 In 2027, useR! comes to Santiago, Chile, for the first time in South America. The conference will also be the tenth edition of LatinR, the Latin American conference on the use of R. A milestone worth celebrating together!
@@ -145,6 +150,7 @@ More details coming soon.
 ### Hosted by
 
 Facultad de Matemáticas, Pontificia Universidad Católica de Chile
+:::
 
 <!--
 ## Keynotes
@@ -179,6 +185,7 @@ generar_cards_keynotes(info_keynotes, col_information = "info_en", width_col = "
 :::
 :::
 
+::: {.content-wrap}
 useR! é a conferência anual da comunidade R. Desde 2004, reúne pessoas que usam e desenvolvem R — de cientistas de dados e pesquisadores a docentes, estudantes e desenvolvedores de pacotes —, na indústria e na academia, para palestras, tutoriais e atividades de networking. É um evento sem fins lucrativos, mantido por voluntários e apoiado pela R Foundation.
 
 Em 2027, o useR! chega pela primeira vez à América do Sul, em Santiago, no Chile. A conferência também será a décima edição da LatinR, a conferência latino-americana sobre o uso de R. Um marco para celebrarmos juntos!
@@ -199,6 +206,7 @@ Mais detalhes em breve.
 ### Organização
 
 Facultad de Matemáticas, Pontificia Universidad Católica de Chile
+:::
 
 <!--
 ## Palestrantes principais
@@ -217,6 +225,7 @@ generar_cards_keynotes(info_keynotes, col_information = "info_pt", width_col = "
 :::
 
 
+<!--
 ::: {.blog-section-es}
 ## Novedades
 
@@ -240,3 +249,4 @@ generar_cards_keynotes(info_keynotes, col_information = "info_pt", width_col = "
 :::
 <br>
 :::
+-->
