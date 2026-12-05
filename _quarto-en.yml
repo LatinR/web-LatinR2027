@@ -34,14 +34,14 @@ website:
           #  href: https://www.eventbrite.com.ar/e/1939670499679
       # - text: "Conference materials"
       #   href: https://github.com/LatinR/presentaciones_latinR2026
-      - text: LatinR 2026
+      - text: LatinR 2027
         menu: 
           - text: "Location"
             href: cronograma/lugar/location.qmd            
-          - text: "Tourist resources"
-            href: cronograma/recursos-turisticos/index-en.qmd
-          - text: "Partner Hotels"
-            href: cronograma/hoteles-aliados/index-en.qmd
+#          - text: "Tourist resources"
+#            href: cronograma/recursos-turisticos/index-en.qmd
+#          - text: "Partner Hotels"
+#            href: cronograma/hoteles-aliados/index-en.qmd
           - text: "Organizing Team"
             href: sobre/equipo/index.qmd        
           - href: sobre/apoyo/sponsors.qmd
@@ -63,6 +63,8 @@ website:
         href: blog/en/index.html                 
       - text: "Past events"
         menu:
+        - text: "2026"
+          href: https://2026.latinr.org/
         - text: "2025"
           href: https://2025.latinr.org/
         - text: "2024"
