@@ -42,9 +42,9 @@ website:
 #            href: cronograma/recursos-turisticos/index-en.qmd
 #          - text: "Partner Hotels"
 #            href: cronograma/hoteles-aliados/index-en.qmd
-          - text: "Organizing Team"
-            href: sobre/equipo/index.qmd        
-          - href: sobre/apoyo/sponsors.qmd
+#          - text: "Organizing Team"
+#            href: sobre/equipo/index.qmd        
+#          - href: sobre/apoyo/sponsors.qmd
           - href: sobre/coc/code-of-conduct.qmd
         #  - href: sobre/ediciones-anteriores/previous-editions.qmd  
       # - text: Program
