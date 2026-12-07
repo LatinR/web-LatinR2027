@@ -32,43 +32,39 @@ website:
          #   href: blog/es/2024-08-01-inscripcion.html 
       #   - text: "Inscripción"
        #    href: https://www.eventbrite.com.ar/e/1939670499679?
-      - text: "Materiales de la conferencia"
-        href: https://github.com/LatinR/presentaciones_latinR2026
-      - text: LatinR 2026
+      # - text: "Materiales de la conferencia"
+      #   href: https://github.com/LatinR/presentaciones_latinR2026
+      - text: LatinR 2027
         menu: 
           - text: "Lugar"
             href: cronograma/lugar/index.qmd 
-          - text: "Recursos turísticos"
-            href: cronograma/recursos-turisticos/index.qmd  
-          - text: "Hoteles Aliados"
-            href: cronograma/hoteles-aliados/index.qmd
-          - text: "Equipo Organizador"
-            href: sobre/equipo/index.qmd        
-          - href: sobre/apoyo/index.qmd
+#          - text: "Recursos turísticos"
+#            href: cronograma/recursos-turisticos/index.qmd  
+#          - text: "Hoteles Aliados"
+#            href: cronograma/hoteles-aliados/index.qmd
+#          - text: "Equipo Organizador"
+#            href: sobre/equipo/index.qmd        
+#          - href: sobre/apoyo/index.qmd
           - href: sobre/coc/index.qmd
         #  - href: sobre/ediciones-anteriores/index.qmd  
-      - text: Programa
-        menu:
-          - text: "Programa resumido"
-            href: cronograma/programa/index.qmd 
-          - text: "Programa detallado"
-            href: cronograma/programa/detallado.qmd
-      #     - text: "Programa de Charlas y Conferencias"
-      #       href: cronograma/programa/index.qmd
-          - text: "Conferencistas"
-            href: cronograma/conferencistas/index.qmd
-          - text: "Tutoriales"
-            href: cronograma/tutoriales/index.qmd
-          - text: "HackeaR"
-            href: cronograma/hackear/index.qmd
-         # - text: "R Dev Day"
-         #   href: cronograma/r-dev-day/index.qmd
-         # - text: "Traslaton rOpenSci"
-         #   href: cronograma/translaton/index.qmd                     
+      # - text: Programa
+      #   menu:
+      #     - text: "Programa resumido"
+      #       href: cronograma/programa/index.qmd 
+      #     - text: "Programa detallado"
+      #       href: cronograma/programa/detallado.qmd
+      #     - text: "Conferencistas"
+      #       href: cronograma/conferencistas/index.qmd
+      #     - text: "Tutoriales"
+      #       href: cronograma/tutoriales/index.qmd
+      #     - text: "HackeaR"
+      #       href: cronograma/hackear/index.qmd
       - text: "Novedades"
         href: blog/es/index.html          
       - text: "Ediciones anteriores"
         menu:
+        - text: "2026"
+          href: https://2026.latinr.org/
         - text: "2025"
           href: https://2025.latinr.org/
         - text: "2024"

@@ -32,44 +32,39 @@ website:
          #   href: blog/pt/2024-08-01-inscricao.qmd
         # - text: "Inscrição"
          #  href: https://www.eventbrite.com.ar/e/1939670499679?aff=oddtdtcreator
-      - text: "Materiais da conferência"
-        href: https://github.com/LatinR/presentaciones_latinR2026
-
-      - text: LatinR 2026
+      # - text: "Materiais da conferência"
+      #   href: https://github.com/LatinR/presentaciones_latinR2026
+      - text: LatinR 2027
         menu: 
           - text: "Localização"
             href: cronograma/lugar/lugar-pt.qmd    
-          - text: "Recursos turísticos"
-            href: cronograma/recursos-turisticos/index-pt.qmd  
-          - text: "Hotéis Aliados"
-            href: cronograma/hoteles-aliados/index-pt.qmd
-          - text: "Equipe organizadora"
-            href: sobre/equipo/index.qmd        
-          - href: sobre/apoyo/apoio.qmd
+#          - text: "Recursos turísticos"
+#            href: cronograma/recursos-turisticos/index-pt.qmd  
+#          - text: "Hotéis Aliados"
+#            href: cronograma/hoteles-aliados/index-pt.qmd
+#          - text: "Equipe organizadora"
+#            href: sobre/equipo/index.qmd        
+#          - href: sobre/apoyo/apoio.qmd
           - href: sobre/coc/codigo-de-conduta.qmd
          # - href: sobre/ediciones-anteriores/edicoes-anteriores.qmd     
-      - text: Programa
-        menu:
-          - text: "Programa resumido"
-            href: cronograma/programa/index.qmd 
-          - text: "Programação detalhada"
-            href: cronograma/programa/detallado.qmd
-      #      - text: "Programação de Palestras"
-      #        href: cronograma/programa/index.qmd
-          - text: "Palestras convidadas"
-            href: cronograma/conferencistas/palestras-convidadas.qmd
-          - text: "Workshops"
-            href: cronograma/tutoriales/workshops-pt.qmd
-          - text: "HackeaR"
-            href: cronograma/hackear/hackear-pt.qmd
-          # - text: "R Dev Day"
-          #   href: cronograma/r-dev-day/rdevday-pt.qmd      
-          # - text: "Traslaton rOpenSci"
-          #   href: cronograma/translaton/translaton-pt.qmd                  
+      # - text: Programa
+      #   menu:
+      #     - text: "Programa resumido"
+      #       href: cronograma/programa/index.qmd 
+      #     - text: "Programação detalhada"
+      #       href: cronograma/programa/detallado.qmd
+      #     - text: "Palestras convidadas"
+      #       href: cronograma/conferencistas/palestras-convidadas.qmd
+      #     - text: "Workshops"
+      #       href: cronograma/tutoriales/workshops-pt.qmd
+      #     - text: "HackeaR"
+      #       href: cronograma/hackear/hackear-pt.qmd
       - text: "Novidades"
         href: blog/pt/index.html   
       - text: Edições anteriores
         menu:
+        - text: "2026"
+          href: https://2026.latinr.org/
         - text: "2025"
           href: https://2025.latinr.org/
         - text: "2024"
