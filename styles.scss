@@ -62,6 +62,19 @@ h1, h2, h3, h4, h5 {
   line-height: 1.5;
 }
 
+/* Contenido de texto bajo el banner de la portada: se limita el ancho
+   para que las líneas no se extiendan por toda la pantalla. */
+.content-wrap {
+  max-width: 800px;
+  margin: 2rem auto;
+  padding: 0 1.5rem;
+  line-height: 1.6;
+}
+
+.content-wrap table {
+  width: 100%;
+}
+
 
 /* about banner */
 
