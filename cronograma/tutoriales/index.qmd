@@ -13,7 +13,7 @@ knitr:
 
 Al completar el [registro para la conferencia](https://www.eventbrite.com.ar/e/1998690018649), podrás seleccionar los tutoriales en los que desees participar. La inscripción es flexible: puedes elegir un único tutorial o tantos como sean de tu interés.
 
-Los tutoriales tienen un [costo de inscripción](https://latinr.org/blog/es/2026-08-25-inscripcion.html), que varía según la categoría del participante.
+Los tutoriales tienen un costo de inscripción adicional, que varía según la categoría del participante.
 
 
 :::
