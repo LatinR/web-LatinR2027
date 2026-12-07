@@ -42,9 +42,9 @@ website:
 #            href: cronograma/recursos-turisticos/index-pt.qmd  
 #          - text: "Hotéis Aliados"
 #            href: cronograma/hoteles-aliados/index-pt.qmd
-          - text: "Equipe organizadora"
-            href: sobre/equipo/index.qmd        
-          - href: sobre/apoyo/apoio.qmd
+#          - text: "Equipe organizadora"
+#            href: sobre/equipo/index.qmd        
+#          - href: sobre/apoyo/apoio.qmd
           - href: sobre/coc/codigo-de-conduta.qmd
          # - href: sobre/ediciones-anteriores/edicoes-anteriores.qmd     
       # - text: Programa
