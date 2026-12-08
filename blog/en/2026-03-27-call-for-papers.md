@@ -3,6 +3,7 @@ title:  "Call for papers"
 date: 2026-03-27
 ref: call-for-papers-2026
 categories: "2026"
+draft: true
 ---
 
 <h3><center>CALL FOR PROPOSALS</center></h3>
