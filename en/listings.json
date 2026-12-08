@@ -6,15 +6,15 @@
     ]
   },
   {
-    "listing": "/blog/pt/index.html",
-    "items": [
-      "/blog/pt/2026-08-23-aviso-dominio-latin-r-com.html"
-    ]
-  },
-  {
     "listing": "/blog/es/index.html",
     "items": [
       "/blog/es/2026-08-23-aviso-dominio-latin-r-com.html"
+    ]
+  },
+  {
+    "listing": "/blog/pt/index.html",
+    "items": [
+      "/blog/pt/2026-08-23-aviso-dominio-latin-r-com.html"
     ]
   }
 ]
