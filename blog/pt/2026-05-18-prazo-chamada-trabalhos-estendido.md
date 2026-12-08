@@ -3,6 +3,7 @@ title: "Prazo da chamada de trabalhos estendido!"
 categories: "2026"
 date: 2026-05-18
 ref: deadline-extension-2026
+draft: true
 ---
 
 <h3><center>CHAMADA DE TRABALHOS — PRAZO ESTENDIDO</center></h3>

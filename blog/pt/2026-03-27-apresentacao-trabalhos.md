@@ -3,6 +3,7 @@ title:  "Chamada de apresentação de trabalhos"
 date: 2026-03-27
 ref: call-for-papers
 categories: "2026"
+draft: true
 ---
 
 <h3><center>Chamada de apresentação de trabalhos aberta!</center></h3>

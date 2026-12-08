@@ -3,6 +3,7 @@ title: "Call for papers deadline extended!"
 categories: "2026"
 date: 2026-05-18
 ref: deadline-extension-2026
+draft: true
 ---
 
 <h3><center>CALL FOR PAPERS — DEADLINE EXTENDED</center></h3>
