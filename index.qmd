@@ -65,7 +65,7 @@ page-layout: custom
 
 ## 20 al 23 de julio de 2027
 
-<center> {{< fa location-dot >}} Facultad de Matemáticas, Pontificia Universidad Católica de Chile, Santiago, Chile </center>
+<center> {{< fa location-dot >}} Pontificia Universidad Católica de Chile, Santiago, Chile </center>
 <br>
 </section>
 <br>
@@ -92,7 +92,11 @@ Más detalles próximamente.
 
 ### Organiza
 
-Facultad de Matemáticas, Pontificia Universidad Católica de Chile
+R Foundation
+
+### Con el apoyo de
+
+Pontificia Universidad Católica de Chile
 :::
 
 <!--
@@ -122,7 +126,7 @@ generar_cards_keynotes(info_keynotes, col_information = "info_es", width_col = "
 
 ## July 20-23, 2027
 
-<center> {{< fa location-dot >}} Facultad de Matemáticas, Pontificia Universidad Católica de Chile, Santiago, Chile </center>
+<center> {{< fa location-dot >}} Pontificia Universidad Católica de Chile, Santiago, Chile </center>
 <br>
 </section>
 <br>
@@ -147,9 +151,13 @@ More details coming soon.
 | 15 June 2027 | Registration closes |
 | 20–23 July 2027 | Conference |
 
+### Organized by
+
+R Foundation
+
 ### Hosted by
 
-Facultad de Matemáticas, Pontificia Universidad Católica de Chile
+Pontificia Universidad Católica de Chile
 :::
 
 <!--
@@ -178,7 +186,7 @@ generar_cards_keynotes(info_keynotes, col_information = "info_en", width_col = "
 
 ## 20 a 23 de julho de 2027
 
-<center> {{< fa location-dot >}} Facultad de Matemáticas, Pontificia Universidad Católica de Chile, Santiago, Chile</center>
+<center> {{< fa location-dot >}} Pontificia Universidad Católica de Chile, Santiago, Chile</center>
 <br>
 </section>
 <br>
@@ -205,7 +213,11 @@ Mais detalhes em breve.
 
 ### Organização
 
-Facultad de Matemáticas, Pontificia Universidad Católica de Chile
+R Foundation
+
+### Com o apoio de
+
+Pontificia Universidad Católica de Chile
 :::
 
 <!--
