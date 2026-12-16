@@ -67,6 +67,11 @@ page-layout: custom
 
 <center> {{< fa location-dot >}} Pontificia Universidad Católica de Chile, Santiago, Chile </center>
 <br>
+
+::: {.text-center}
+<a class="btn btn-primary btn-lg" href="cronograma/llamado-trabajos/index.qmd" role="button">Enviar una propuesta</a>
+:::
+
 </section>
 <br>
 :::
@@ -128,6 +133,11 @@ generar_cards_keynotes(info_keynotes, col_information = "info_es", width_col = "
 
 <center> {{< fa location-dot >}} Pontificia Universidad Católica de Chile, Santiago, Chile </center>
 <br>
+
+::: {.text-center}
+<a class="btn btn-primary btn-lg" href="cronograma/llamado-trabajos/call-for-papers.qmd" role="button">Submit a proposal</a>
+:::
+
 </section>
 <br>
 :::
@@ -188,6 +198,11 @@ generar_cards_keynotes(info_keynotes, col_information = "info_en", width_col = "
 
 <center> {{< fa location-dot >}} Pontificia Universidad Católica de Chile, Santiago, Chile</center>
 <br>
+
+::: {.text-center}
+<a class="btn btn-primary btn-lg" href="cronograma/llamado-trabajos/chamada-trabalhos.qmd" role="button">Enviar uma proposta</a>
+:::
+
 </section>
 <br>
 :::

@@ -24,10 +24,10 @@ website:
         text: "ES"    
       - text: "Home"
         href: /index.html
-      # - text: Attend
-      #   menu:
-      #     - text: "Call for Papers"
-      #       href: blog/en/2026-06-03-second-deadline-extension.html
+      - text: Attend
+        menu:
+          - text: "Call for Papers"
+            href: cronograma/llamado-trabajos/call-for-papers.qmd
           # - text: "About Registration"
           #  href: blog/en/2024-08-01-register.html
           #- text: "Registration"

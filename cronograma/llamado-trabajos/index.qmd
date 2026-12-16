@@ -1,0 +1,104 @@
+---
+title: "Llamado a presentación de trabajos"
+---
+
+**¡La convocatoria de propuestas está abierta hasta el 30 de enero de 2027!**
+
+El comité de programa de useR! 2027 invita a usuarias, usuarios y desarrolladoras/es de R de todo el mundo a enviar resúmenes para charlas, charlas relámpago, pósters y tutoriales. Los resúmenes serán evaluados por pares por el comité científico y la aceptación se basará en el contenido y en el balance del programa. Una vez aceptados, se espera que las y los autores se registren a la conferencia y asistan en forma presencial a la sesión en la que su presentación esté programada.
+
+La conferencia de este año da la bienvenida a contribuciones de personas y grupos que demuestren innovaciones y hallazgos usando R. El comité alienta a todas las personas a compartir su trabajo, sean principiantes o expertas en R.
+
+::: {.text-center}
+<a class="btn btn-primary btn-lg" href="https://events.digital-research.academy/event/148/" role="button" target="_blank" rel="noopener">Enviar una propuesta</a>
+:::
+
+## Fechas clave
+
+| Fecha | Hito |
+|---|---|
+| 15 de diciembre de 2026 | Apertura de la convocatoria de propuestas |
+| 30 de enero de 2027 | Cierre de la convocatoria de propuestas |
+| Principios de marzo de 2027 | Notificación de aceptación |
+| 15 de marzo de 2027 | Apertura de inscripciones |
+| 15 de junio de 2027 | Cierre de inscripciones |
+| 20 al 23 de julio de 2027 | Conferencia |
+
+## Tipos de presentación
+
+-   **Charlas (15 minutos):** Charlas tradicionales de conferencia que presentan desarrollos técnicos, contribuciones metodológicas o aplicaciones prácticas. Las charlas tendrán asignados 20 minutos en el cronograma, para incluir tiempo de preguntas y respuestas (15 minutos de presentación y 5 de preguntas).
+-   **Charlas relámpago (5 minutos):** Presentaciones breves y focalizadas sobre temas específicos de R, como nuevos paquetes, aplicaciones o ideas de investigación emergentes. Ideales para compartir trabajo en progreso y generar discusión.
+-   **Pósters:** Presentaciones visuales de investigación, métodos o aplicaciones. Este formato es especialmente adecuado para presentar hallazgos preliminares, explorar nuevas ideas, mostrar proyectos e iniciativas comunitarias, y recibir retroalimentación. Las y los presentadores deben estar preparados para sostener discusiones uno a uno y explicar su trabajo a personas asistentes con distintas disciplinas y niveles de conocimiento técnico.
+-   **Tutoriales (2 a 3 horas):** Sesiones interactivas para enseñar habilidades prácticas de R. Damos la bienvenida a tutoriales centrados en aplicaciones del mundo real de R, que aborden temas de interés para participantes de diversas disciplinas.
+
+## Temas de interés
+
+**1. Ciencia de datos y modelado**
+
+-   Modelado y métodos estadísticos
+-   Inteligencia artificial, machine learning y minería de datos
+-   Visualización y análisis de datos
+
+**2. Desarrollo e infraestructura de R**
+
+-   Desarrollo de paquetes y aplicaciones
+-   R en producción y programación eficiente
+-   Investigación reproducible, bases de datos y flujos de trabajo de desarrollo
+-   Herramientas e IDEs, incluyendo Positron
+
+**3. R en investigación y práctica**
+
+-   Aplicaciones en dominios científicos, sociales, gubernamentales y profesionales
+-   Casos de estudio y tendencias emergentes
+-   Investigación computacional e interdisciplinaria
+
+**4. Comunidad y educación en R**
+
+-   Enseñanza y aprendizaje de R
+-   Construcción de comunidad, difusión y mentoría
+-   Compromiso y colaboración a nivel global
+
+## Lineamientos para el envío
+
+### Resúmenes
+
+Envía tu propuesta a través del [sistema de envío de resúmenes de useR! 2027](https://events.digital-research.academy/event/148/).
+
+Los resúmenes deben estar escritos en el idioma de la presentación (inglés o español), e incluir las siguientes secciones:
+
+-   Idioma en el que se dictará la charla
+-   Información de autoría, incluyendo afiliaciones (100 palabras)
+-   Título
+-   Tema principal
+-   Palabras clave (de 3 a 5)
+-   Resumen (hasta 350 palabras). Describe claramente el tema, la motivación, el aporte principal y la relevancia de tu presentación para la comunidad de R. Destaca los principales aprendizajes o conocimientos prácticos que obtendrán quienes asistan.
+-   Una indicación de si el tema propuesto ya fue presentado en conferencias anteriores
+-   Enlace a un recurso externo, como un repositorio de GitHub o un informe técnico
+
+#### Enfoque de la conferencia
+
+Recuerda que esta no es una conferencia específica de una disciplina, sino un punto de encuentro para personas de diversos campos que comparten el interés por usar R. Por eso, las propuestas deben enfocarse en cómo se usa R más que exclusivamente en el tema disciplinar o la pregunta de investigación abordada. Las propuestas deben describir claramente el rol de R en el trabajo, destacando los paquetes, herramientas o flujos de trabajo involucrados.
+
+Tu resumen debe estar escrito pensando en una audiencia fuera de tu propia disciplina, cuyo punto en común es el uso de R. Evita la jerga y los acrónimos específicos de tu disciplina, y explica tu trabajo de manera que personas de diferentes campos puedan entender y apreciar su contribución a la comunidad de R.
+
+### Tutoriales
+
+Envía tu propuesta a través del [sistema de envío de resúmenes de useR! 2027](https://events.digital-research.academy/event/148/).
+
+Los envíos deben estar escritos en el idioma en el que se dictará el tutorial (inglés o español), e incluir las siguientes secciones:
+
+-   Título del tutorial
+-   Breve biografía de quienes instruyen
+-   Tema que cubre
+-   Palabras clave (de 3 a 5)
+-   Número máximo propuesto de participantes
+-   Franja horaria: mañana (9:00–12:00) o tarde (15:00–18:00)
+-   Resumen (hasta 250 palabras)
+-   Requisitos previos y público destinatario
+-   Esquema del tutorial (incluyendo estrategias pedagógicas)
+-   Enlace a los materiales del tutorial (si están disponibles)
+
+[Código de conducta](../../sobre/coc/index.qmd)
+
+::: {.text-center}
+<a class="btn btn-primary btn-lg" href="https://events.digital-research.academy/event/148/" role="button" target="_blank" rel="noopener">Enviar una propuesta</a>
+:::
