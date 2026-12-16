@@ -1,0 +1,104 @@
+---
+title: "Call for Papers"
+---
+
+**The call for contributions is open until 30 January 2027!**
+
+The program committee for useR! 2027 invites R users and developers from around the world to submit abstracts for talks, lightning talks, posters, and tutorials. Abstracts will be peer-reviewed by the scientific committee and acceptance will be based on content and program balance. Once accepted, the authors will be expected to register for the conference and attend in person the session for which their presentation is scheduled.
+
+This year's conference welcomes contributions from individuals and groups that demonstrate innovations and insights using R. The committee encourages everyone to share their work, regardless of whether they are novices or experts in R.
+
+::: {.text-center}
+<a class="btn btn-primary btn-lg" href="https://events.digital-research.academy/event/148/" role="button" target="_blank" rel="noopener">Submit a proposal</a>
+:::
+
+## Key Dates
+
+| Date | Milestone |
+|---|---|
+| 15 December 2026 | Call for proposals opens |
+| 30 January 2027 | Call for proposals closes |
+| early March 2027 | Notification of acceptance |
+| 15 March 2027 | Registration opens |
+| 15 June 2027 | Registration closes |
+| 20–23 July 2027 | Conference |
+
+## Submission Types
+
+-   **Talks (15 minutes):** Traditional conference talks presenting technical developments, methodological contributions, or practical applications. Talks will be allotted 20 minutes on the schedule to include time for Q&A (15 minutes for the presentation and 5 for Q&A).
+-   **Lightning talks (5 minutes):** Brief, focused presentations on specific R topics, such as new packages, applications, or emerging research ideas. Ideal for sharing work in progress and sparking discussions.
+-   **Posters:** Visual presentations of research, methods, or applications. This format is particularly suitable for presenting preliminary findings, exploring new ideas, showcasing projects and community initiatives, and receiving feedback. Presenters should be prepared to engage in one-on-one discussions and explain their work to attendees with different disciplinary backgrounds and levels of technical expertise.
+-   **Tutorials (2–3 hours):** Interactive sessions teaching practical R skills. We welcome tutorials focusing on real-world applications of R and addressing topics of interest to participants from diverse disciplinary backgrounds.
+
+## Topics of Interest
+
+**1. Data Science and Modeling**
+
+-   Statistical modeling and methods
+-   Artificial intelligence, machine learning, and data mining
+-   Data visualization and data analysis
+
+**2. R Development and Infrastructure**
+
+-   Package and application development
+-   R in production and efficient programming
+-   Reproducible research, databases, and development workflows
+-   Tools and IDEs, including Positron
+
+**3. R in Research and Practice**
+
+-   Applications across scientific, social, government, and professional domains
+-   Case studies and emerging trends
+-   Computational and interdisciplinary research
+
+**4. R Community and Education**
+
+-   Teaching and learning R
+-   Community building, outreach, and mentorship
+-   Global engagement and collaboration
+
+## Submission Guidelines
+
+### Abstracts
+
+Send your submission via the [useR! 2027 abstract submission system](https://events.digital-research.academy/event/148/).
+
+Submissions must be written in the language of the presentation (English or Spanish), and they should include the following sections:
+
+-   Language in which the talk will be delivered
+-   Author information, including affiliations (100 words)
+-   Title
+-   Primary topic
+-   Keywords (3 to 5)
+-   Abstract (up to 350 words). Clearly describe the topic, motivation, main contribution, and relevance of your presentation to the R community. Highlight the key takeaways or practical insights that participants will gain from attending.
+-   An indication of whether the submitted topic has been presented at previous conferences
+-   Link to an external resource, such as a GitHub repo or technical report
+
+#### Conference focus
+
+Please remember that this is not a discipline-specific conference, but a meeting point for people from diverse fields who share an interest in using R. Submissions should therefore focus on how R is used rather than exclusively on the disciplinary topic or research question being addressed. Proposals must clearly describe the role of R in the work, highlighting the packages, tools, or workflows involved.
+
+Your abstract should be written for an audience outside your own discipline, whose common ground is the use of R. Avoid discipline-specific jargon and acronyms, and explain your work in a way that allows people from different fields to understand and appreciate its contribution to the R community.
+
+### Tutorials
+
+Send your submission via the [useR! 2027 abstract submission system](https://events.digital-research.academy/event/148/).
+
+Submissions must be written in the language in which the tutorial will be delivered (English or Spanish), and they should include the following sections:
+
+-   Title of the tutorial
+-   Brief biography of the instructors
+-   Topic that it covers
+-   Keywords (3 to 5)
+-   Proposed maximum number of participants
+-   Time slot: morning (9:00–12:00) or afternoon (15:00–18:00)
+-   Abstract (up to 250 words)
+-   Prerequisites and intended audience
+-   Outline of the tutorial (including pedagogical strategies)
+-   Link to the tutorial materials (if available)
+
+[Code of conduct](../../sobre/coc/code-of-conduct.qmd)
+
+::: {.text-center}
+<a class="btn btn-primary btn-lg" href="https://events.digital-research.academy/event/148/" role="button" target="_blank" rel="noopener">Submit a proposal</a>
+:::

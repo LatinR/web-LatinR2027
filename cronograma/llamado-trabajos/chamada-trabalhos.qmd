@@ -1,0 +1,104 @@
+---
+title: "Chamada para submissão de trabalhos"
+---
+
+**A chamada de propostas está aberta até 30 de janeiro de 2027!**
+
+O comitê de programação da useR! 2027 convida usuários e desenvolvedores de R de todo o mundo a enviar resumos de palestras, palestras relâmpago, pôsteres e tutoriais. Os resumos serão avaliados por pares pelo comitê científico, e a aceitação será baseada no conteúdo e no equilíbrio da programação. Uma vez aceitos, espera-se que os autores se inscrevam na conferência e compareçam presencialmente à sessão em que sua apresentação estiver programada.
+
+A conferência deste ano recebe contribuições de pessoas e grupos que demonstrem inovações e descobertas usando R. O comitê incentiva todos a compartilhar seu trabalho, sejam iniciantes ou especialistas em R.
+
+::: {.text-center}
+<a class="btn btn-primary btn-lg" href="https://events.digital-research.academy/event/148/" role="button" target="_blank" rel="noopener">Enviar uma proposta</a>
+:::
+
+## Datas importantes
+
+| Data | Marco |
+|---|---|
+| 15 de dezembro de 2026 | Abertura da chamada de propostas |
+| 30 de janeiro de 2027 | Encerramento da chamada de propostas |
+| início de março de 2027 | Notificação de aceitação |
+| 15 de março de 2027 | Abertura das inscrições |
+| 15 de junho de 2027 | Encerramento das inscrições |
+| 20 a 23 de julho de 2027 | Conferência |
+
+## Tipos de submissão
+
+-   **Palestras (15 minutos):** Palestras tradicionais de conferência apresentando desenvolvimentos técnicos, contribuições metodológicas ou aplicações práticas. As palestras terão 20 minutos reservados na programação, incluindo tempo para perguntas e respostas (15 minutos de apresentação e 5 de perguntas).
+-   **Palestras relâmpago (5 minutos):** Apresentações breves e focadas sobre temas específicos de R, como novos pacotes, aplicações ou ideias de pesquisa emergentes. Ideais para compartilhar trabalhos em andamento e estimular discussões.
+-   **Pôsteres:** Apresentações visuais de pesquisas, métodos ou aplicações. Este formato é particularmente adequado para apresentar resultados preliminares, explorar novas ideias, mostrar projetos e iniciativas comunitárias, e receber feedback. Os apresentadores devem estar preparados para dialogar individualmente e explicar seu trabalho a participantes de diferentes formações disciplinares e níveis de conhecimento técnico.
+-   **Tutoriais (2 a 3 horas):** Sessões interativas ensinando habilidades práticas de R. Recebemos tutoriais focados em aplicações reais de R e que abordem temas de interesse para participantes de diversas áreas disciplinares.
+
+## Temas de interesse
+
+**1. Ciência de dados e modelagem**
+
+-   Modelagem e métodos estatísticos
+-   Inteligência artificial, aprendizado de máquina e mineração de dados
+-   Visualização e análise de dados
+
+**2. Desenvolvimento e infraestrutura de R**
+
+-   Desenvolvimento de pacotes e aplicações
+-   R em produção e programação eficiente
+-   Pesquisa reprodutível, bancos de dados e fluxos de trabalho de desenvolvimento
+-   Ferramentas e IDEs, incluindo Positron
+
+**3. R em pesquisa e prática**
+
+-   Aplicações em domínios científicos, sociais, governamentais e profissionais
+-   Estudos de caso e tendências emergentes
+-   Pesquisa computacional e interdisciplinar
+
+**4. Comunidade e educação em R**
+
+-   Ensino e aprendizagem de R
+-   Construção de comunidade, divulgação e mentoria
+-   Engajamento e colaboração global
+
+## Diretrizes de submissão
+
+### Resumos
+
+Envie sua proposta através do [sistema de submissão de resumos da useR! 2027](https://events.digital-research.academy/event/148/).
+
+As submissões devem ser escritas no idioma da apresentação (inglês ou espanhol), e devem incluir as seguintes seções:
+
+-   Idioma em que a palestra será proferida
+-   Informações dos autores, incluindo afiliações (100 palavras)
+-   Título
+-   Tema principal
+-   Palavras-chave (de 3 a 5)
+-   Resumo (até 350 palavras). Descreva claramente o tema, a motivação, a principal contribuição e a relevância da sua apresentação para a comunidade R. Destaque os principais aprendizados ou insights práticos que os participantes obterão ao assistir.
+-   Uma indicação se o tema submetido já foi apresentado em conferências anteriores
+-   Link para um recurso externo, como um repositório no GitHub ou relatório técnico
+
+#### Foco da conferência
+
+Lembre-se de que esta não é uma conferência específica de uma disciplina, mas um ponto de encontro para pessoas de diversas áreas que compartilham o interesse em usar R. As submissões devem, portanto, focar em como o R é utilizado, e não exclusivamente no tema disciplinar ou na questão de pesquisa abordada. As propostas devem descrever claramente o papel do R no trabalho, destacando os pacotes, ferramentas ou fluxos de trabalho envolvidos.
+
+Seu resumo deve ser escrito para um público fora da sua própria disciplina, cujo ponto em comum é o uso de R. Evite jargões e siglas específicos da sua disciplina, e explique seu trabalho de forma que pessoas de diferentes áreas possam entender e apreciar sua contribuição para a comunidade R.
+
+### Tutoriais
+
+Envie sua proposta através do [sistema de submissão de resumos da useR! 2027](https://events.digital-research.academy/event/148/).
+
+As submissões devem ser escritas no idioma em que o tutorial será ministrado (inglês ou espanhol), e devem incluir as seguintes seções:
+
+-   Título do tutorial
+-   Breve biografia dos instrutores
+-   Tema que ele aborda
+-   Palavras-chave (de 3 a 5)
+-   Número máximo proposto de participantes
+-   Horário: manhã (9:00–12:00) ou tarde (15:00–18:00)
+-   Resumo (até 250 palavras)
+-   Pré-requisitos e público-alvo
+-   Esboço do tutorial (incluindo estratégias pedagógicas)
+-   Link para os materiais do tutorial (se disponíveis)
+
+[Código de conduta](../../sobre/coc/codigo-de-conduta.qmd)
+
+::: {.text-center}
+<a class="btn btn-primary btn-lg" href="https://events.digital-research.academy/event/148/" role="button" target="_blank" rel="noopener">Enviar uma proposta</a>
+:::
